@@ -1,0 +1,9 @@
+{
+  "name": "Nexus AI Productivity",
+  "description": "An all-in-one productivity suite featuring AI-powered task management, smart notes, focus timers, creative tools (Veo/Imagen), and real-time voice assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
